@@ -1,0 +1,11 @@
+[tools]
+go = "latest"
+node = "26"
+
+[dotfiles]
+"~/.config/git/config" = {}
+"~/.config/git/ignore" = {}
+"~/.config/mise" = { mode = "track" }
+"~/.zprofile" = {}
+"~/.zshenv" = {}
+"~/.zshrc" = {}
